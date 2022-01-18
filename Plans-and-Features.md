@@ -9,4 +9,4 @@
 * pill hyperlinks to source comments
 
 # Other
-* n-word pill NTF
+* n-word pill NFT
