@@ -7,6 +7,8 @@
 # Website
 * Analytics and census data
 * pill hyperlinks to source comments
+* pills from same author highlight
 
 # Other
-* n-word pill NFT
+* pill NFT
+* secondary bot to track down old pills
