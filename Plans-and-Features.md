@@ -9,6 +9,7 @@
 * Analytics and census data
 * pill hyperlinks to source comments
 * pills from same author highlight
+* hover over pill to see tracked data
 * display PC for each user who has it saved
 * show 'hot users' ticker of user page hits in the last hour
 
