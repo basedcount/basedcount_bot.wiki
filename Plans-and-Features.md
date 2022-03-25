@@ -1,9 +1,8 @@
 # Bot
 * pill count in comment replies
 * gif/image replies, especially for ranking up or custom cards (possibly monetized)
-* store pills and source comment
 * track PCM automod and delete pills from deleted comments
-* add command to store PC url
+* add command to store politicaltests.github.io url
 
 # Website
 * Analytics and census data
@@ -15,4 +14,3 @@
 
 # Other
 * pill NFT
-* secondary bot to track down old pills
