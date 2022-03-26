@@ -1,5 +1,4 @@
 # Bot
-* pill count in comment replies
 * gif/image replies, especially for ranking up or custom cards (possibly monetized)
 * track PCM automod and delete pills from deleted comments
 * add command to store politicaltests.github.io url
