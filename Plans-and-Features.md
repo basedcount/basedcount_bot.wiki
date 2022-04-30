@@ -2,6 +2,7 @@
 * gif/image replies, especially for ranking up or custom cards (possibly monetized)
 * track PCM automod and delete pills from deleted comments
 * add command to store politicaltests.github.io url
+* Revoke the ability for unflaireds to base others
 
 # Website
 * Analytics and census data
